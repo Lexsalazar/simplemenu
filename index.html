@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+    <title>ORDER MENU</title>
+
+    <style>
+        .welcome{
+            color: blue;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: bold;
+            font-size: 15px;
+        }
+
+        .intro{
+            text-align: justify;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: black;
+        } 
+        .SupremeFact{
+            text-align: justify;
+            font-weight: 2px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .MeatsFact{
+            text-align: justify;
+            font-weight: 2px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .VeggiesFact{
+            text-align: justify;
+            font-weight: 2px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .Read {
+            position: fixed;
+            padding: 0;
+            margin: 0;
+            color: white;
+            background-color: none;
+            font-style: italic;
+            letter-spacing: .5px;
+            top: 560px;
+            left: 40px;
+            animation: blinker 2.5s step-end infinite;
+            z-index: 7777;
+        }
+
+        @keyframes blinker {
+            80% {
+            opacity: 0;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="header">
+            <h3 class="NameTitle" style="margin-left: 10px;"><span style="color: rgb(237, 9, 9); font-size: 20px;">LUIJIN </span> PIZZA</h3>
+            <img class="toplogo" src="images/pizzaimg.png" alt="Have a MonsterPiz Bites">
+        </div>
+        <div>
+            <button class="MenuButton" type="button" onclick="toggleMessageBox()">Menu</button>
+
+            <div class="message-box" id="messageBox">
+                <h4 class="orderlist" style="color: blue; text-decoration: underline; text-underline-offset: 3px; font-family: Verdana, Geneva, Tahoma, sans-serif;">ORDER LIST:</h4>
+                <ol>
+                    <li>Supreme Pizza</li>
+                    <li>Meats Pizza</li>
+                    <li>Veggies Pizza</li>
+                </ol>
+                
+                <p class="intro">
+                    <h4 class="welcome">Welcome!</h4>
+                    <h5>Let's begin your day with our freshly made and delicious pizza. the exceptional scent and combinations of tasty toppings, where we choose exclusively the best ingredients that aim to satisfy everyone.</h5>
+                </p>
+                <button class="close-btn" onclick="toggleMessageBox()">Close</button>
+            </div>
+
+            <script>
+                function toggleMessageBox() {
+                  const messageBox = document.getElementById('messageBox');
+                  if (messageBox.style.display === "none" || messageBox.style.display === "") {
+                    messageBox.style.display = "block";
+                  } else {
+                    messageBox.style.display = "none";
+                  }
+                }
+            </script>
+        </div>
+    </nav>
+
+    <nav>
+        <div>
+            <button class="Supreme-btn" onclick="SupremeMessageBox()"><span style="font-weight: bold; color: black;">SUPREME PIZZA</span></button>
+            
+            <div class="supremeMessageBox" id="SupMessageBox">
+                <h5 style="text-align: center; color: blue; text-decoration: underline; text-underline-offset: 3px;">SUPREME TOPPINGS</h5>
+                <ul>
+                   <li>Pepperoni</li>
+                   <li>Ham</li>
+                   <li>Italian Sausage</li>
+                   <li>Mushrooms</li>
+                   <li>Onions</li>
+                   <li>Green Peppers</li>
+                   <li>Pineapple</li>
+                   <li>Black Olives</li>
+                </ul>
+                <p class="SupremeFact">
+                    <h5>A <span style="color: blue; font-weight: bold;">Supreme Pizza </span>typically includes a combination of popular toppings like pepperoni, sausage, mushrooms, onions, and bell peppers, often with a tomato sauce base and mozzarella cheese.</h5>
+                </p>
+                <button class="close-sup-btn" onclick="SupremeMessageBox()">Close</button>
+            </div>
+
+            <script>
+                function SupremeMessageBox() {
+                  const SupMessageBox = document.getElementById('SupMessageBox');
+                  if (SupMessageBox.style.display === "none" || SupMessageBox.style.display === "") {
+                    SupMessageBox.style.display = "block";
+                  } else {
+                    SupMessageBox.style.display = "none";
+                  }
+                }
+            </script>
+        </div>
+    </nav> 
+
+    <nav>
+        <div>
+            <button class="Meats-btn" onclick="MeatsMessageBox()"><span style="font-weight: bold; color: white; colo">MEATS PIZZA</span></button>
+            
+            <div class="meatsMessageBox" id="MeatsMessageBox">
+                <h5 style="text-align: center; color: blue; text-decoration: underline; text-underline-offset: 3px;">MEATS TOPPINGS</h5>
+                <ul>
+                   <li>Pepperoni</li>
+                   <li>Ham</li>
+                   <li>Italian Sausage</li>
+                   <li>Bacon</li>
+                   <li>Beef</li>
+                   <li>Chicken</li>
+                </ul>
+                <p class="MeatsFact">
+                    <h5>A <span style="color: blue; font-weight: bold;">Meats Pizza </span>is a popular and delicious topping on pizza. Common meat toppings include pepperoni, sausage, ham, bacon, chicken, and ground beef. These meats add savory flavors and complement other toppings like cheese and sauce.</h5>
+                </p>
+                <button class="close-meats-btn" onclick="MeatsMessageBox()">Close</button>
+            </div>
+
+            <script>
+                function MeatsMessageBox() {
+                  const MeatsMessageBox = document.getElementById('MeatsMessageBox');
+                  if (MeatsMessageBox.style.display === "none" || MeatsMessageBox.style.display === "") {
+                    MeatsMessageBox.style.display = "block";
+                  } else {
+                    MeatsMessageBox.style.display = "none";
+                  }
+                }
+            </script>
+        </div>
+    </nav>
+
+    <nav>
+        <div>
+            <button class="Veggies-btn" onclick="VeggiesMessageBox()"><span style="font-weight: bold; color: black;">VEGGIES<br>PIZZA</span></button>
+            
+            <div class="vegMessageBox" id="VegMessageBox">
+                <h5 style="text-align: center; color: blue; text-decoration: underline; text-underline-offset: 3px;">VEGGIE TOPPINGS</h5>
+                <ul>
+                   <li>Onions</li>
+                   <li>Green Peppers</li>
+                   <li>Mushrooms</li>
+                   <li>Black Olives</li>
+                   <li>Roma Tomatoes</li>
+                </ul>
+
+                <p class="VeggiesFact">
+                    <h5>A <span style="color: blue; font-weight: bold;">Veggies Pizza </span>is a great option, offering a delicious and customizable way to enjoy pizza while incorporating a variety of vegetables. It can be a healthy and balanced meal, especially when paired with a salad.</h5>
+                </p>
+                <button class="close-veggies-btn" onclick="VeggiesMessageBox()">Close</button>
+            </div>
+
+            <script>
+                function VeggiesMessageBox() {
+                  const VegMessageBox = document.getElementById('VegMessageBox');
+                  if (VegMessageBox.style.display === "none" || VegMessageBox.style.display === "") {
+                    VegMessageBox.style.display = "block";
+                  } else {
+                    VegMessageBox.style.display = "none";
+                  }
+                }
+            </script>
+        </div>
+    </nav>
+
+    <nav>
+        <div>
+            <h5 class="Read">Click the button below to watch video!!!</h5>
+            <button type="Button" onclick="window.open('https://www.youtube.com/shorts/GrTDwaIbRC0', '_blank')">Go to Link</button>
+    
+        </div>
+    </nav>
+    
+    <nav>
+        <div>
+            <img class="background" src="images/pizzabackground.png" alt="coverimage">
+        </div>
+    </nav>
+
+</body>
+</html>

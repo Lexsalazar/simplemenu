@@ -1,0 +1,312 @@
+/* Body Features and Configurations */
+
+body {
+    background-color: black;
+    margin: 0;
+    padding: 0;
+    z-index: 8888888;
+}
+
+.background {
+    background-repeat: no-repeat; 
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 680px;
+    opacity: 0.5; 
+    z-index: 9999999;
+}
+
+/* Header Features and Configurations */
+
+.header {
+    background-color: lightgreen;
+    padding: 1px;
+    height: 50px;
+    border: black;
+    z-index: 444444444;
+}
+
+.TitleName {
+    display: inline;
+    letter-spacing: 1px;
+    font-style: italic;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 10;
+    position: fixed;
+    z-index: 1111111;
+}
+
+.toplogo {
+    width: 40px;
+    height: 40px;
+    position: relative;
+    bottom: 50px;
+    left: 140px;
+    border: 0; 
+    margin: 0;
+    z-index: 10; 
+}
+
+/* Order List Features and Configurations */
+
+.MenuButton {
+    background-color: aliceblue;
+    padding: 5px 10px;
+    width: 70px;
+    height: 35px;
+    font-size: 14px;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border: solid;
+    border-radius: 5px;
+    margin: 0;
+    position: fixed;
+    cursor: pointer;
+    left: 290px;
+    top: 10px;
+    z-index: 2222222;
+}
+
+.message-box {
+    display: none;
+    border: 1px solid black;
+    padding: 20px;
+    background-color: aliceblue;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: italic;
+    width: 170px;
+    height: 410px;
+    margin: 0px;
+    border-radius: 5px;
+    position: fixed;
+    top: 70px;
+    left: 40%;
+    z-index: 1111;
+    cursor: move;
+}
+
+.message-box ol {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left: 2px;
+}
+
+.close-btn {
+    position: fixed;
+    background-color: #f44336;
+    color: white;
+    border: solid;
+    border-color: black;
+    padding: 5px 10px;
+    width: 70px;
+    height: 35px;
+    border-radius: 5px;
+    cursor: pointer;
+    top: 470px;
+    left: 223px;
+    z-index: 99999;
+    
+}
+
+/* Supreme Button Features and Configurations */
+
+.Supreme-btn {
+    background-color: lightgreen;
+    background-image: url("images/Supremeimg.png");
+    background-position: cover;
+    background-position: center;
+    padding: 0;
+    height: 100px;
+    width: 130px;
+    font-size: 13px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    border: solid;
+    border-radius: 5px;
+    margin: 0px;
+    position: fixed;
+    cursor: pointer;
+    left: 10px;
+    top: 70px;
+    z-index: 3333;
+}
+
+.supremeMessageBox {
+    display: none;
+    border: 1px solid black;
+    padding: 20px;
+    background-color: aliceblue;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: italic;
+    width: 170px;
+    height: 410px;
+    margin: 0px;
+    border-radius: 5px;
+    position: fixed;
+    top: 70px;
+    left: 40%;
+    z-index: 2222;
+    cursor: move;
+}
+
+.supremeMessageBox ol {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left: 2px;
+}
+
+.close-sup-btn {
+    position: fixed;
+    background-color: #f44336;
+    color: white;
+    border: solid;
+    border-color: black;
+    padding: 5px 10px;
+    width: 70px;
+    height: 35px;
+    border-radius: 5px;
+    cursor: pointer;
+    top: 470px;
+    left: 223px;
+    z-index: 88888;
+}
+
+/* Meats Button Features and Configurations */
+
+.Meats-btn {
+    background-color: lightgreen;
+    background-image: url("images/Meatsimg.png");
+    background-position: cover;
+    background-position: center;
+    padding: 0;
+    height: 100px;
+    width: 130px;
+    font-size: 13px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    border: solid;
+    border-radius: 5px;
+    margin: 0px;
+    position: fixed;
+    cursor: pointer;
+    left: 10px;
+    top: 211px;
+    z-index: 4444;
+}
+
+.meatsMessageBox {
+    display: none;
+    border: 1px solid black;
+    padding: 20px;
+    background-color: aliceblue;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: italic;
+    width: 170px;
+    height: 410px;
+    margin: 0px;
+    border-radius: 5px;
+    position: fixed;
+    top: 70px;
+    left: 40%;
+    z-index: 3333;
+    cursor: move;
+}
+
+.meatsMessageBox ol {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left: 2px;
+}
+
+.close-meats-btn {
+    position: fixed;
+    background-color: #f44336;
+    color: white;
+    border: solid;
+    border-color: black;
+    padding: 5px 10px;
+    width: 70px;
+    height: 35px;
+    border-radius: 5px;
+    cursor: pointer;
+    top: 470px;
+    left: 223px;
+    z-index: 77777;
+}
+
+/* Veggie Button Features and Configurations */
+
+.Veggies-btn {
+    background-color: lightgreen;
+    background-image: url("images/veggiesimg.png");
+    background-position: cover;
+    background-position: center;
+    padding: 0;
+    height: 100px;
+    width: 130px;
+    font-size: 13px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    border: solid;
+    border-radius: 5px;
+    margin: 0px;
+    position: fixed;
+    cursor: pointer;
+    left: 10px;
+    top: 356px;
+    z-index: 5555;
+}
+
+.vegMessageBox {
+    display: none;
+    border: 1px solid black;
+    padding: 20px;
+    background-color: aliceblue;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: italic;
+    width: 170px;
+    height: 410px;
+    margin: 0px;
+    border-radius: 5px;
+    position: fixed;
+    top: 70px;
+    left: 40%;
+    z-index: 5555;
+    cursor: move;
+}
+
+.vegMessageBox ol {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left: 2px;
+}
+
+.close-veggies-btn {
+    position: fixed;
+    background-color: #f44336;
+    color: white;
+    border: solid;
+    border-color: black;
+    padding: 5px 10px;
+    width: 70px;
+    height: 35px;
+    border-radius: 5px;
+    cursor: pointer;
+    top: 470px;
+    left: 223px;
+    z-index: 666666;
+}
+
+/* Video Button Functions and Configurations */
+
+button{
+    background-color: lightgreen;
+    border: solid;
+    height: 40px;
+    width: 90px;
+    position: fixed;
+    font-size: 13px;
+    font-weight: bold;
+    top: 585px;
+    left: 143px;
+    border-radius: 5px;
+    cursor: pointer;
+    z-index: 6666;
+}
